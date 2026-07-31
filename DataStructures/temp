@@ -1,0 +1,6 @@
+function parameter (parameter){
+
+	return parameter;
+}
+
+parameter("hello world");
